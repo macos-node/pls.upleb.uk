@@ -16,7 +16,7 @@
 - **Login**: NIP-07 (browser extension) + NIP-55 (Amber callback URI)
 - `kind:1` — live notes feed
 
-Primary relay card defaults to `wss://relay.fizx.uk`; secondary `RelayBadge` strip probes the GRASP-only `wss://git.upleb.uk`.
+Primary relay card defaults to `wss://relay.nfunc.xyz`; secondary `RelayBadge` strip probes the GRASP-only `wss://git.upleb.uk`.
 
 ## Develop
 
@@ -39,4 +39,4 @@ Server addresses and the nginx / SSL / DNS notes for the wider deployment live i
 
 ---
 
-_Sister repo on the other side: <https://github.com/adjmx/pls.fizx.uk>_
+_Sister repo: <https://github.com/macos-node/pls.nfunc.xyz> · archived: <https://github.com/adjmx/pls.fizx.uk>_
